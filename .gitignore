@@ -1,0 +1,19 @@
+# Editor
+.vscode
+
+# Code output files
+*.txt
+
+# Ignore compiled object files and executables
+*.o
+*.obj
+*.exe
+*.out
+*.ilk
+*.pdb
+
+# Ignore editor and temporary files
+*~
+*.swp
+*.bak
+.DS_Store
